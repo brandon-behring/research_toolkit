@@ -1,6 +1,6 @@
 ---
 name: topic-discovery
-description: Mine a knowledge corpus (default: the interview-prep LaTeX series) into a prioritized, deduplicated topic_backlog.yml of deepen and adjacent research topics, each handing off to /research-plan.
+description: 'Mine a knowledge corpus (default: the interview-prep LaTeX series) into a prioritized, deduplicated topic_backlog.yml of deepen and adjacent research topics, each handing off to /research-plan.'
 allowed-tools: Read, Bash, Glob, Grep, Write, Edit
 ---
 
